@@ -1,0 +1,38 @@
+// Debate DAG
+digraph {
+	UI [label=UserInputNode]
+	A1 [label="AgentA (Round 1)"]
+	M1 [label=MemoryNode]
+	B1 [label="AgentB (Round 2)"]
+	M2 [label=MemoryNode]
+	A2 [label="AgentA (Round 3)"]
+	M3 [label=MemoryNode]
+	B2 [label="AgentB (Round 4)"]
+	M4 [label=MemoryNode]
+	A3 [label="AgentA (Round 5)"]
+	M5 [label=MemoryNode]
+	B3 [label="AgentB (Round 6)"]
+	M6 [label=MemoryNode]
+	A4 [label="AgentA (Round 7)"]
+	M7 [label=MemoryNode]
+	B4 [label="AgentB (Round 8)"]
+	M8 [label=MemoryNode]
+	J [label=JudgeNode]
+	UI -> A1
+	A1 -> M1
+	M1 -> B1
+	B1 -> M2
+	M2 -> A2
+	A2 -> M3
+	M3 -> B2
+	B2 -> M4
+	M4 -> A3
+	A3 -> M5
+	M5 -> B3
+	B3 -> M6
+	M6 -> A4
+	A4 -> M7
+	M7 -> B4
+	B4 -> M8
+	M8 -> J
+}
